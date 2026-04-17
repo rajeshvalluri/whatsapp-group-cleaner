@@ -1,0 +1,23 @@
+2026-02-20 11:25:15 - Starting C:\Program Files\nodejs\node.exe  C:\ClrWhatsapp\node_modules\node-windows\lib\wrapper.js --file C:\ClrWhatsapp\whatsapp_cleaner.js --scriptoptions= --log "WhatsApp Group Cleaner wrapper" --grow 0.25 --wait 2 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-20 11:25:15 - Started 808
+2026-02-20 19:18:29 - Starting C:\Program Files\nodejs\node.exe  C:\ClrWhatsapp\node_modules\node-windows\lib\wrapper.js --file C:\ClrWhatsapp\whatsapp_cleaner.js --scriptoptions= --log "WhatsApp Group Cleaner wrapper" --grow 0.25 --wait 2 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-20 20:15:30 - Starting C:\Program Files\nodejs\node.exe  C:\ClrWhatsapp\node_modules\node-windows\lib\wrapper.js --file C:\ClrWhatsapp\whatsapp_cleaner.js --scriptoptions= --log "WhatsApp Group Cleaner wrapper" --grow 0.25 --wait 2 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-20 20:15:30 - Started 10136
+2026-02-21 16:53:03 - Starting C:\Program Files\nodejs\node.exe  C:\ClrWhatsapp\node_modules\node-windows\lib\wrapper.js --file C:\ClrWhatsapp\whatsapp_cleaner.js --scriptoptions= --log "WhatsApp Group Cleaner wrapper" --grow 0.25 --wait 2 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-02-21 16:53:03 - Started 4404
+2026-04-10 10:09:02 - Stopping whatsappgroupcleaner.exe
+2026-04-10 10:09:02 - ProcessKill 4404
+2026-04-10 10:09:02 - Shutdown exception
+Message:A system shutdown is in progress.
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-10 10:09:50 - Starting C:\Program Files\nodejs\node.exe  C:\ClrWhatsapp\node_modules\node-windows\lib\wrapper.js --file C:\ClrWhatsapp\whatsapp_cleaner.js --scriptoptions= --log "WhatsApp Group Cleaner wrapper" --grow 0.25 --wait 2 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-04-10 10:09:50 - Started 4724

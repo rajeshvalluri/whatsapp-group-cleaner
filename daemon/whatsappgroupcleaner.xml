@@ -1,0 +1,30 @@
+<service>
+	<id>whatsappgroupcleaner.exe</id>
+	<name>WhatsApp Group Cleaner</name>
+	<description>Automatically clears WhatsApp group chats every 2 hours</description>
+	<executable>C:\Program Files\nodejs\node.exe</executable>
+	<argument>C:\ClrWhatsapp\node_modules\node-windows\lib\wrapper.js</argument>
+	<argument>--file</argument>
+	<argument>C:\ClrWhatsapp\whatsapp_cleaner.js</argument>
+	<argument>--scriptoptions=</argument>
+	<argument>--log</argument>
+	<argument>WhatsApp Group Cleaner wrapper</argument>
+	<argument>--grow</argument>
+	<argument>0.25</argument>
+	<argument>--wait</argument>
+	<argument>2</argument>
+	<argument>--maxrestarts</argument>
+	<argument>3</argument>
+	<argument>--abortonerror</argument>
+	<argument>n</argument>
+	<argument>--stopparentfirst</argument>
+	<argument>undefined</argument>
+	<logmode>rotate</logmode>
+	<stoptimeout>30sec</stoptimeout>
+	<serviceaccount>
+		<domain>MEDIAWORKS</domain>
+		<user>LocalSystem</user>
+		<password></password>
+	</serviceaccount>
+	<workingdirectory>C:\ClrWhatsapp</workingdirectory>
+</service>
