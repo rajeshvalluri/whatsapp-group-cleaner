@@ -42,16 +42,7 @@ process.on('unhandledRejection', (err) => {
 // Configuration
 const CLEAR_INTERVAL = 1 * 5 * 60 * 1000; // Every 5 minutes
 const GROUP_KEYWORDS = [
-    'Friends In Sydney',
-    'Vetlapalem',
-    'Telugu Desam',
-    'Origins of Lanka',
-    'TeluguDesam',
-    'SRKSS',
-    'RECW',
-    'NITW',
-    'Australia Social Media',
-    'Andhra Entrepreneurs'
+    'Friends'
     // Add keywords that appear in your group names
     // e.g., if your group is "Family Group", just add "Family"
 ];
